@@ -5,7 +5,7 @@
     <link>https://CarlosVitorino.github.io/morning-digest/</link>
     <description>Your personalized morning news digest with clickbait filtering. Topics: Technology, Science, Business, Politics, Software Development, Gadgets.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:36:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:29:02 GMT</lastBuildDate>
     <atom:link href="https://CarlosVitorino.github.io/morning-digest/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
@@ -297,6 +297,15 @@
     </item>
 
     <item>
+      <title>Sierra completes 3 months of work in 2 days with Codex</title>
+      <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+      <description>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>ai</category>
+      <source>OpenAI Blog</source>
+    </item>
+
+    <item>
       <title>Momentic builds software tests that adapt as products change</title>
       <link>https://openai.com/business/customer-stories/momentic</link>
       <description>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</description>
@@ -355,15 +364,6 @@
       <link>https://openai.com/index/greptile-code-review-codex-astra</link>
       <description>How Greptile uses GPT-6 Astra to test user workflows, Daybreak to strengthen security, and Codex to reduce rework.</description>
       <pubDate>Mon, 26 Oct 2026 22:00:00 GMT</pubDate>
-      <category>ai</category>
-      <source>OpenAI Blog</source>
-    </item>
-
-    <item>
-      <title>How Grupo Boticário uses AI to strengthen human connections</title>
-      <link>https://openai.com/index/grupo-boticario</link>
-      <description>Almost 50 years after starting in a compounding pharmacy in Paraná, the group operates a proprietary agent platform that autonomously resolves up to 80% of resellers’ operational requests—enabling the sales force to take on an advisory role.</description>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
       <category>ai</category>
       <source>OpenAI Blog</source>
     </item>
