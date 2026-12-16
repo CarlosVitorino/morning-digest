@@ -5,7 +5,7 @@
     <link>https://CarlosVitorino.github.io/morning-digest/</link>
     <description>Your personalized morning news digest with clickbait filtering. Topics: Technology, Science, Business, Politics, Software Development, Gadgets.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:58:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:02:40 GMT</lastBuildDate>
     <atom:link href="https://CarlosVitorino.github.io/morning-digest/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
@@ -243,6 +243,33 @@
     </item>
 
     <item>
+      <title>The Download: Teaching robots to move and the AI clone economy</title>
+      <link>https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/</link>
+      <description>This is today&amp;#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&amp;#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&amp;#8230;</description>
+      <pubDate>Tue, 15 Dec 2026 13:10:00 GMT</pubDate>
+      <category>ai</category>
+      <source>MIT Technology Review</source>
+    </item>
+
+    <item>
+      <title>AI taught robots to think. Now they need to learn to move.</title>
+      <link>https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/</link>
+      <description>Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&amp;#8230;</description>
+      <pubDate>Tue, 15 Dec 2026 08:24:23 GMT</pubDate>
+      <category>ai</category>
+      <source>MIT Technology Review</source>
+    </item>
+
+    <item>
+      <title>We might be easier to clone than we think</title>
+      <link>https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/</link>
+      <description>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&amp;#8230;</description>
+      <pubDate>Mon, 14 Dec 2026 18:07:49 GMT</pubDate>
+      <category>ai</category>
+      <source>MIT Technology Review</source>
+    </item>
+
+    <item>
       <title>The Download: AI clones of doctors and not-quite-breakthroughs</title>
       <link>https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/</link>
       <description>This is today&amp;#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&amp;#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&amp;#8230;</description>
@@ -288,12 +315,21 @@
     </item>
 
     <item>
-      <title>Roundtables: What’s Working, What’s Changing, What’s Next in 2027</title>
-      <link>https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/</link>
-      <description>Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what&amp;#8230;</description>
-      <pubDate>Thu, 10 Dec 2026 10:00:00 GMT</pubDate>
+      <title>Dynamic Weird Machine Programming</title>
+      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+      <description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</description>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
       <category>ai</category>
-      <source>MIT Technology Review</source>
+      <source>OpenAI Blog</source>
+    </item>
+
+    <item>
+      <title>How Meesho lets AI clear low-risk pull requests</title>
+      <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
+      <description>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</description>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+      <category>ai</category>
+      <source>OpenAI Blog</source>
     </item>
 
     <item>
@@ -328,42 +364,6 @@
       <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
       <description>GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.</description>
       <pubDate>Tue, 24 Nov 2026 13:00:00 GMT</pubDate>
-      <category>ai</category>
-      <source>OpenAI Blog</source>
-    </item>
-
-    <item>
-      <title>Connected intelligence for in-house legal</title>
-      <link>https://openai.com/business/learn/connected-intelligence-for-in-house-legal</link>
-      <description>Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.</description>
-      <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
-      <category>ai</category>
-      <source>OpenAI Blog</source>
-    </item>
-
-    <item>
-      <title>CodeRabbit scales agentic software development and ships 20x more</title>
-      <link>https://openai.com/index/coderabbit-codex-daybreak</link>
-      <description>CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.</description>
-      <pubDate>Mon, 09 Nov 2026 08:00:00 GMT</pubDate>
-      <category>ai</category>
-      <source>OpenAI Blog</source>
-    </item>
-
-    <item>
-      <title>Merge builds product and business tools with OpenAI technology</title>
-      <link>https://openai.com/index/merge-builds-with-openai</link>
-      <description>Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates.</description>
-      <pubDate>Thu, 05 Nov 2026 08:00:00 GMT</pubDate>
-      <category>ai</category>
-      <source>OpenAI Blog</source>
-    </item>
-
-    <item>
-      <title>Qodo builds context into AI code review with Codex</title>
-      <link>https://openai.com/index/qodo-codex-plugin</link>
-      <description>Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.</description>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
       <category>ai</category>
       <source>OpenAI Blog</source>
     </item>
