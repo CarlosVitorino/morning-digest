@@ -5,7 +5,7 @@
     <link>https://CarlosVitorino.github.io/morning-digest/</link>
     <description>Your personalized morning news digest with clickbait filtering. Topics: Technology, Science, Business, Politics, Software Development, Gadgets.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:08:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:11:52 GMT</lastBuildDate>
     <atom:link href="https://CarlosVitorino.github.io/morning-digest/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
@@ -243,6 +243,33 @@
     </item>
 
     <item>
+      <title>The Download: AI&amp;#8217;s year in 10 charts and China&amp;#8217;s grip on rare earths</title>
+      <link>https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/</link>
+      <description>This is today&amp;#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&amp;#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&amp;#8230;</description>
+      <pubDate>Thu, 17 Dec 2026 13:10:00 GMT</pubDate>
+      <category>ai</category>
+      <source>MIT Technology Review</source>
+    </item>
+
+    <item>
+      <title>Why is the world so worried about China’s control of rare earths?</title>
+      <link>https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/</link>
+      <description>Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides&amp;#8230;</description>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 GMT</pubDate>
+      <category>ai</category>
+      <source>MIT Technology Review</source>
+    </item>
+
+    <item>
+      <title>These 10 charts show what changed in AI in 2026</title>
+      <link>https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/</link>
+      <description>It’s been a crazy year for AI.&amp;#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&amp;#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&amp;#8230;</description>
+      <pubDate>Thu, 17 Dec 2026 09:40:09 GMT</pubDate>
+      <category>ai</category>
+      <source>MIT Technology Review</source>
+    </item>
+
+    <item>
       <title>The Download: The internet&amp;#8217;s bot takeover and introducing AI @ Work</title>
       <link>https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/</link>
       <description>This is today&amp;#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&amp;#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&amp;#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&amp;#8230;</description>
@@ -283,33 +310,6 @@
       <link>https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/</link>
       <description>Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&amp;#8230;</description>
       <pubDate>Tue, 15 Dec 2026 08:24:23 GMT</pubDate>
-      <category>ai</category>
-      <source>MIT Technology Review</source>
-    </item>
-
-    <item>
-      <title>We might be easier to clone than we think</title>
-      <link>https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/</link>
-      <description>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&amp;#8230;</description>
-      <pubDate>Mon, 14 Dec 2026 18:07:49 GMT</pubDate>
-      <category>ai</category>
-      <source>MIT Technology Review</source>
-    </item>
-
-    <item>
-      <title>The Download: AI clones of doctors and not-quite-breakthroughs</title>
-      <link>https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/</link>
-      <description>This is today&amp;#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&amp;#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&amp;#8230;</description>
-      <pubDate>Mon, 14 Dec 2026 13:10:00 GMT</pubDate>
-      <category>ai</category>
-      <source>MIT Technology Review</source>
-    </item>
-
-    <item>
-      <title>Doctors are getting paid $500 an hour to create AI clones of themselves</title>
-      <link>https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/</link>
-      <description>Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&amp;#8230;</description>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 GMT</pubDate>
       <category>ai</category>
       <source>MIT Technology Review</source>
     </item>
