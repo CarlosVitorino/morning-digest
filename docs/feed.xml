@@ -5,7 +5,7 @@
     <link>https://CarlosVitorino.github.io/morning-digest/</link>
     <description>Your personalized morning news digest with clickbait filtering. Topics: Technology, Science, Business, Politics, Software Development, Gadgets.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:44:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:30:27 GMT</lastBuildDate>
     <atom:link href="https://CarlosVitorino.github.io/morning-digest/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
@@ -243,6 +243,15 @@
     </item>
 
     <item>
+      <title>The Download: AI&amp;#8217;s hidden methane problem and our hunt for young innovators</title>
+      <link>https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/</link>
+      <description>This is today&amp;#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&amp;#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&amp;#8230;</description>
+      <pubDate>Mon, 21 Dec 2026 13:10:00 GMT</pubDate>
+      <category>ai</category>
+      <source>MIT Technology Review</source>
+    </item>
+
+    <item>
       <title>The shocking methane math of the data center boom</title>
       <link>https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/</link>
       <description>In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to&amp;#8230;</description>
@@ -283,15 +292,6 @@
       <link>https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/</link>
       <description>This is today&amp;#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&amp;#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&amp;#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&amp;#8230;</description>
       <pubDate>Wed, 16 Dec 2026 14:10:00 GMT</pubDate>
-      <category>ai</category>
-      <source>MIT Technology Review</source>
-    </item>
-
-    <item>
-      <title>Modernizing enterprise infrastructure for AI</title>
-      <link>https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/</link>
-      <description>For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&amp;#8230;</description>
-      <pubDate>Wed, 16 Dec 2026 13:30:00 GMT</pubDate>
       <category>ai</category>
       <source>MIT Technology Review</source>
     </item>
