@@ -5,7 +5,7 @@
     <link>https://CarlosVitorino.github.io/morning-digest/</link>
     <description>Your personalized morning news digest with clickbait filtering. Topics: Technology, Science, Business, Politics, Software Development, Gadgets.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:30:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:23:02 GMT</lastBuildDate>
     <atom:link href="https://CarlosVitorino.github.io/morning-digest/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
@@ -243,6 +243,15 @@
     </item>
 
     <item>
+      <title>Why biologists sense an AI reckoning ahead</title>
+      <link>https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/</link>
+      <description>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&amp;#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&amp;#8230;</description>
+      <pubDate>Mon, 21 Dec 2026 19:26:41 GMT</pubDate>
+      <category>ai</category>
+      <source>MIT Technology Review</source>
+    </item>
+
+    <item>
       <title>The Download: AI&amp;#8217;s hidden methane problem and our hunt for young innovators</title>
       <link>https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/</link>
       <description>This is today&amp;#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&amp;#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that&amp;#8230;</description>
@@ -283,15 +292,6 @@
       <link>https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/</link>
       <description>It’s been a crazy year for AI.&amp;#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&amp;#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&amp;#8230;</description>
       <pubDate>Thu, 17 Dec 2026 09:40:09 GMT</pubDate>
-      <category>ai</category>
-      <source>MIT Technology Review</source>
-    </item>
-
-    <item>
-      <title>The Download: The internet&amp;#8217;s bot takeover and introducing AI @ Work</title>
-      <link>https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/</link>
-      <description>This is today&amp;#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&amp;#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&amp;#160; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because&amp;#8230;</description>
-      <pubDate>Wed, 16 Dec 2026 14:10:00 GMT</pubDate>
       <category>ai</category>
       <source>MIT Technology Review</source>
     </item>
