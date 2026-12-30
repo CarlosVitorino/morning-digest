@@ -5,7 +5,7 @@
     <link>https://CarlosVitorino.github.io/morning-digest/</link>
     <description>Your personalized morning news digest with clickbait filtering. Topics: Technology, Science, Business, Politics, Software Development, Gadgets.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:03:53 GMT</lastBuildDate>
     <atom:link href="https://CarlosVitorino.github.io/morning-digest/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
@@ -261,15 +261,6 @@
     </item>
 
     <item>
-      <title>The Download: Science&amp;#8217;s existential AI crisis and the right to know</title>
-      <link>https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/</link>
-      <description>This is today&amp;#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&amp;#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so&amp;#8230;</description>
-      <pubDate>Wed, 23 Dec 2026 13:10:00 GMT</pubDate>
-      <category>ai</category>
-      <source>MIT Technology Review</source>
-    </item>
-
-    <item>
       <title>Qodo reviews code 1.5x as fast with 50% fewer tokens</title>
       <link>https://openai.com/business/customer-stories/qodo</link>
       <description>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</description>
@@ -364,6 +355,15 @@
       <link>https://openai.com/index/qodo-codex-plugin</link>
       <description>Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.</description>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <category>ai</category>
+      <source>OpenAI Blog</source>
+    </item>
+
+    <item>
+      <title>Greptile takes bug detection beyond code review with GPT-6 Astra</title>
+      <link>https://openai.com/index/greptile-code-review-codex-astra</link>
+      <description>How Greptile uses GPT-6 Astra to test user workflows, Daybreak to strengthen security, and Codex to reduce rework.</description>
+      <pubDate>Mon, 26 Oct 2026 22:00:00 GMT</pubDate>
       <category>ai</category>
       <source>OpenAI Blog</source>
     </item>
